@@ -1,0 +1,53 @@
+Logs:
+Hostname: StrawberryCipher
+IP Address: 10.20.30.40
+
+User Activity Logs:
+help
+ip a
+ip route
+hostname I
+hostname -I
+ping sinrevilo.moc
+ping xeno-byte.moc
+ping gi4nt-tcr.moc
+traceroute sinverilo.moc
+traceroute xeno-byte.moc
+traceroute gi4nt-tcr.moc
+nslookup sinrevilo.moc
+nslookup xeno-byte.moc
+nslookup gi4nt-tcr.moc
+dig sinverilo.moc
+dig xeno-byte.moc
+dig gi4nt-tcr.moc
+nmap 89.562.167.1
+nmap 149.658.125.3
+nmap 78.562.35.6
+nmap -sV 89.562.167.1
+nmap -sV 149.658.125.3
+nmap -sV 78.562.35.6
+nmap -A 89.562.167.1
+nmap -A 149.658.125.3
+nmap -A 78.562.35.6
+arp-scan --localhost
+arp-scan --localnet
+sudo arp-scan --localnet
+tcpdump -i 89.562.167.1
+tcpdump -i 149.658.125.3
+tcpdump -i 78.562.35.6
+curl sinrevilo.moc
+curl xeno-byte.moc
+curl gi4nt-tcr.moc
+nc 89.562.167.1 80
+nc 89.563.167.1 443
+whois 89.563.167.1
+whois 149.658.125.3
+whois 78.562.35.6
+LS
+ls
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+wget activity_log.txt
+wget activity_real.txt
+wget activity_10_log.txt
